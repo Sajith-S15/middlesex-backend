@@ -1,0 +1,26 @@
+[
+  {
+    "id": "p1",
+    "name": "John Smith",
+    "team": "Middlesex CC",
+    "role": "Batsman",
+    "battingStats": { "runs": 1250, "matches": 18, "average": 41.67 },
+    "bowlingStats": { "wickets": 2, "matches": 18 }
+  },
+  {
+    "id": "p2",
+    "name": "David Brown",
+    "team": "Middlesex CC",
+    "role": "All-rounder",
+    "battingStats": { "runs": 890, "matches": 16, "average": 34.23 },
+    "bowlingStats": { "wickets": 24, "matches": 16, "average": 22.5 }
+  },
+  {
+    "id": "p3",
+    "name": "James Wilson",
+    "team": "Middlesex CC",
+    "role": "Bowler",
+    "battingStats": { "runs": 120, "matches": 14 },
+    "bowlingStats": { "wickets": 32, "matches": 14, "average": 18.75 }
+  }
+]

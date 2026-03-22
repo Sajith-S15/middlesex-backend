@@ -1,0 +1,26 @@
+[
+  {
+    "id": "m1",
+    "homeTeam": "Middlesex CC",
+    "awayTeam": "Surrey CCC",
+    "date": "2024-07-15",
+    "venue": "Lord's",
+    "result": "Middlesex won by 4 wickets"
+  },
+  {
+    "id": "m2",
+    "homeTeam": "Essex CCC",
+    "awayTeam": "Middlesex CC",
+    "date": "2024-07-22",
+    "venue": "Chelmsford",
+    "result": "Essex won by 28 runs"
+  },
+  {
+    "id": "m3",
+    "homeTeam": "Middlesex CC",
+    "awayTeam": "Kent CCC",
+    "date": "2024-08-01",
+    "venue": "Lord's",
+    "result": "Match drawn"
+  }
+]
